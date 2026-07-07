@@ -1,0 +1,8 @@
+{
+  "name": "whatspp-clone-mcp",
+  "version": "1.0.0",
+  "scripts": {
+    "unzip": "node unzip.js",
+    "inspect": "node inspect.js"
+  }
+}
